@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizcita Technologies | Custom Software, TMS & Website Design</title>
+    <meta name="description" content="Nizcita Technologies builds custom business software, flagship TMS Software (100+ active clients), responsive websites, and offers domain registration (.com, .in, .co.in, .org) at minimum, reasonable prices.">
+    <meta property="og:title" content="Nizcita Technologies | Custom Software, TMS & Web Design">
+    <meta property="og:description" content="Affordable custom software, TMS Software powering 100+ active clients, website design, and domain purchase. Call or WhatsApp +91 99169 70401.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="image_4ad401.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                        },
+                        mint: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(20, 83, 45, 0.10)',
+                        'card-hover': '0 20px 40px -15px rgba(234, 88, 12, 0.18)',
+                        'glow': '0 0 50px -12px rgba(249, 115, 22, 0.38)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            background-color: #f0fdf4;
+            color: #14532d;
+        }
+
+        .bg-web-hero {
+            background-image:
+                radial-gradient(rgba(234, 88, 12, 0.14) 1px, transparent 1px),
+                linear-gradient(135deg, #dcfce7 0%, #f0fdf4 52%, #ffedd5 100%);
+            background-size: 26px 26px, 100% 100%;
+        }
+
+        .bg-grid-light {
+            background-image: radial-gradient(rgba(22, 163, 74, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .page-section { display: none; }
+        .page-section.active {
+            display: block;
+            animation: pageReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes pageReveal {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+.hero-slide-text { display: none; }
+        .hero-slide-text.active {
+            display: block;
+            animation: textSlideIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes textSlideIn {
+            from { opacity: 0; transform: translateX(22px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .hero-slide { display: none; }
+        .hero-slide.active {
+            display: block;
+            animation: slideFade 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes slideFade {
+            from { opacity: 0; transform: translateY(8px) scale(0.995); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .wa-pulse::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 9999px;
+            border: 2px solid rgba(234, 88, 12, 0.55);
+            animation: pulseRing 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); opacity: 0.9; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
+        }
+
+        .float-btn {
+            box-shadow: 0 12px 28px -6px rgba(20, 83, 45, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .float-btn:hover {
+            transform: translateY(-3px) scale(1.06);
+            box-shadow: 0 18px 32px -6px rgba(234, 88, 12, 0.4);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 220px;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-mint-50 text-mint-900 flex flex-col min-h-screen selection:bg-orange-600 selection:text-white">
+
+    <!-- Sticky Header (Top Utility Bar Removed) -->
+    <header class="bg-mint-100/95 backdrop-blur-lg border-b border-mint-300/80 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo -->
+                <a href="#home" onclick="navigate('home'); return false;" class="inline-flex items-baseline gap-2 group focus:outline-none">
+                    <span class="font-extrabold text-[1.45rem] leading-none tracking-tight text-mint-950 select-none">nizc<span class="inline-block bg-[#ff0000] text-white font-extrabold px-1.5 py-0.5 mx-0.5 rounded-[5px] leading-none align-baseline">IT</span>a</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-1" aria-label="Primary">
+                    <button type="button" onclick="navigate('home')" data-nav="home" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-bold text-white bg-orange-600 shadow-sm transition">Home</button>
+                    <button type="button" onclick="navigate('about')" data-nav="about" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-mint-900 hover:text-orange-700 hover:bg-mint-200/70 transition">About</button>
+                    <button type="button" onclick="navigate('services')" data-nav="services" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-mint-900 hover:text-orange-700 hover:bg-mint-200/70 transition">Service</button>
+                    <button type="button" onclick="navigate('domain')" data-nav="domain" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-mint-900 hover:text-orange-700 hover:bg-mint-200/70 transition">Domain Purchase</button>
+                    <button type="button" onclick="navigate('contact')" data-nav="contact" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-mint-900 hover:text-orange-700 hover:bg-mint-200/70 transition">Contact</button>
+                </nav>
+
+                <!-- Mobile Hamburger -->
+                <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden w-10 h-10 rounded-xl border border-mint-300 bg-white/80 flex items-center justify-center text-mint-900 hover:bg-mint-200 transition">
+                    <i class="fa-solid fa-bars text-lg" id="mobile-menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-mint-50 border-t border-mint-200 px-4 py-4 space-y-1 shadow-lg">
+            <button type="button" onclick="navigate('home'); closeMobileMenu();" data-mobile-nav="home" class="mobile-nav-btn block w-full text-left px-4 py-3 rounded-xl font-bold text-white bg-orange-600">Home</button>
+            <button type="button" onclick="navigate('about'); closeMobileMenu();" data-mobile-nav="about" class="mobile-nav-btn block w-full text-left px-4 py-3 rounded-xl font-semibold text-mint-900 hover:bg-mint-200/60">About</button>
+            <button type="button" onclick="navigate('services'); closeMobileMenu();" data-mobile-nav="services" class="mobile-nav-btn block w-full text-left px-4 py-3 rounded-xl font-semibold text-mint-900 hover:bg-mint-200/60">Service</button>
+            <button type="button" onclick="navigate('domain'); closeMobileMenu();" data-mobile-nav="domain" class="mobile-nav-btn block w-full text-left px-4 py-3 rounded-xl font-semibold text-mint-900 hover:bg-mint-200/60">Domain Purchase</button>
+            <button type="button" onclick="navigate('contact'); closeMobileMenu();" data-mobile-nav="contact" class="mobile-nav-btn block w-full text-left px-4 py-3 rounded-xl font-semibold text-mint-900 hover:bg-mint-200/60">Contact</button>
+            <div class="pt-3 mt-2 border-t border-mint-200 grid grid-cols-2 gap-2.5">
+                <a href="tel:+919916970401" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-mint-700 text-white text-sm font-bold">
+                    <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/919916970401" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-bold">
+                    <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow bg-mint-50">
+
+        <!-- ==================== HOME PAGE ==================== -->
+        <section id="page-home" class="page-section active">
+
+            <!-- Hero Carousel -->
+            <div id="hero-carousel" class="relative bg-web-hero text-mint-900 overflow-hidden border-b border-mint-200">
+                <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-mint-300/45 rounded-full blur-3xl"></div>
+                <div class="pointer-events-none absolute -bottom-32 right-0 w-[28rem] h-[28rem] bg-orange-300/35 rounded-full blur-3xl"></div>
+
+                <div class="relative z-10">
+                    <!-- Slide 1: Digital Jamana & Core Business Need -->
+                    <div class="hero-slide active py-9 sm:py-11 lg:py-12">
+                        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 border border-orange-300 text-orange-700 text-xs font-bold uppercase tracking-wider mb-3.5">
+                                    <i class="fa-solid fa-bolt text-orange-600"></i>
+                                    Top All-in-One IT Company · Nizcita Technologies
+                                </span>
+                                <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight text-mint-900">
+                                    Website &amp; Software Required for All Business — <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">Digitalize Your Business</span>
+                                </h1>
+                                <p class="mt-4 text-base text-mint-800 leading-relaxed max-w-xl">
+                                    It&rsquo;s a <strong>Digital Jamana</strong>. Kindly digitalize your business with Nizcita Technologies—we design high-converting websites, ready-to-run business software, and customized software built around your exact operations.
+                                </p>
+                                <div class="mt-6 flex flex-wrap gap-3">
+                                    <button type="button" onclick="openInquiry('Custom Software Development')" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold shadow-lg shadow-orange-600/25 transition inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-rocket text-sm"></i>
+                                        <span>Digitalize My Business</span>
+                                    </button>
+                                    <button type="button" onclick="navigate('services')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-mint-100 border border-mint-300 text-mint-900 font-bold transition shadow-sm">
+                                        Explore Services
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-2xl overflow-hidden border-2 border-mint-200 bg-white shadow-glow">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzE0NTMyZCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjY1MzQiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2VhNTgwYyIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgIDxjaXJjbGUgY3g9IjY4MCIgY3k9IjkwIiByPSIxNDAiIGZpbGw9IiNmYjkyM2MiIGZpbGwtb3BhY2l0eT0iMC4xOCIvPgogICAgICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSI0MzAiIHI9IjE2MCIgZmlsbD0iIzRhZGU4MCIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CiAgICAgIDwhLS0gRGFzaGJvYXJkIHdpbmRvdyAtLT4KICAgICAgPHJlY3QgeD0iNzAiIHk9Ijc1IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjM1MCIgcng9IjIyIiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuOTYiLz4KICAgICAgPHJlY3QgeD0iNzAiIHk9Ijc1IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjQ4IiByeD0iMjIiIGZpbGw9IiNmMGZkZjQiLz4KICAgICAgPHJlY3QgeD0iNzAiIHk9IjEwMCIgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMyIgZmlsbD0iI2YwZmRmNCIvPgogICAgICA8Y2lyY2xlIGN4PSIxMDYiIGN5PSI5OSIgcj0iNyIgZmlsbD0iI2VmNDQ0NCIvPgogICAgICA8Y2lyY2xlIGN4PSIxMzAiIGN5PSI5OSIgcj0iNyIgZmlsbD0iI2Y1OWUwYiIvPgogICAgICA8Y2lyY2xlIGN4PSIxNTQiIGN5PSI5OSIgcj0iNyIgZmlsbD0iIzIyYzU1ZSIvPgogICAgICA8cmVjdCB4PSIyMDAiIHk9Ijg4IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIyIiByeD0iMTEiIGZpbGw9IiNkY2ZjZTciLz4KICAgICAgPHRleHQgeD0iMjIwIiB5PSIxMDMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxNjY1MzQiPm5pemNpdGEuaW4gLyBkaWdpdGFsLWJ1c2luZXNzLWh1YjwvdGV4dD4KICAgICAgPCEtLSBMZWZ0IHNpZGViYXIgLS0+CiAgICAgIDxyZWN0IHg9Ijk2IiB5PSIxNDYiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjUyIiByeD0iMTQiIGZpbGw9IiNmMGZkZjQiLz4KICAgICAgPHJlY3QgeD0iMTEyIiB5PSIxNjYiIHdpZHRoPSI5OCIgaGVpZ2h0PSIyOCIgcng9IjgiIGZpbGw9IiNlYTU4MGMiLz4KICAgICAgPHRleHQgeD0iMTI4IiB5PSIxODQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiPk92ZXJ2aWV3PC90ZXh0PgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjIwNiIgd2lkdGg9Ijk4IiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI2JiZjdkMCIvPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjIzNiIgd2lkdGg9IjgyIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI2RjZmNlNyIvPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjI2NiIgd2lkdGg9IjkwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI2RjZmNlNyIvPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjI5NiIgd2lkdGg9Ijc2IiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI2RjZmNlNyIvPgogICAgICA8IS0tIE1ldHJpYyBjYXJkcyAtLT4KICAgICAgPHJlY3QgeD0iMjQ4IiB5PSIxNDYiIHdpZHRoPSIxNDYiIGhlaWdodD0iOTIiIHJ4PSIxNCIgZmlsbD0iI2ZmZjdlZCIgc3Ryb2tlPSIjZmVkN2FhIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iMjY2IiB5PSIxNzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM5YTM0MTIiPldFQlNJVEVTPC90ZXh0PgogICAgICA8dGV4dCB4PSIyNjYiIHk9IjIxMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2VhNTgwYyI+MjAwMCs8L3RleHQ+CiAgICAgIDxyZWN0IHg9IjQwOCIgeT0iMTQ2IiB3aWR0aD0iMTQ2IiBoZWlnaHQ9IjkyIiByeD0iMTQiIGZpbGw9IiNmMGZkZjQiIHN0cm9rZT0iI2JiZjdkMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjQyNiIgeT0iMTc1IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTY2NTM0Ij5TT0ZUV0FSRVM8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjQyNiIgeT0iMjEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTU4MDNkIj42KzwvdGV4dD4KICAgICAgPHJlY3QgeD0iNTY4IiB5PSIxNDYiIHdpZHRoPSIxMzYiIGhlaWdodD0iOTIiIHJ4PSIxNCIgZmlsbD0iI2ZmZjdlZCIgc3Ryb2tlPSIjZmVkN2FhIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNTg0IiB5PSIxNzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM5YTM0MTIiPlRNUyBMSVZFPC90ZXh0PgogICAgICA8dGV4dCB4PSI1ODQiIHk9IjIxMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2VhNTgwYyI+MTAwKzwvdGV4dD4KICAgICAgPCEtLSBHcm93dGggY2hhcnQgLS0+CiAgICAgIDxyZWN0IHg9IjI0OCIgeT0iMjU2IiB3aWR0aD0iNDU2IiBoZWlnaHQ9IjE0MiIgcng9IjE0IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNkY2ZjZTciIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8dGV4dCB4PSIyNjgiIHk9IjI4NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzE0NTMyZCI+RGlnaXRhbCBKYW1hbmEgQnVzaW5lc3MgR3Jvd3RoPC90ZXh0PgogICAgICA8cmVjdCB4PSIyNzUiIHk9IjM0NiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzg2ZWZhYyIvPgogICAgICA8cmVjdCB4PSIzMzAiIHk9IjMzMCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjUyIiByeD0iNiIgZmlsbD0iIzRhZGU4MCIvPgogICAgICA8cmVjdCB4PSIzODUiIHk9IjMxNiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjY2IiByeD0iNiIgZmlsbD0iIzIyYzU1ZSIvPgogICAgICA8cmVjdCB4PSI0NDAiIHk9IjMwMiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjgwIiByeD0iNiIgZmlsbD0iIzE2YTM0YSIvPgogICAgICA8cmVjdCB4PSI0OTUiIHk9IjI4OCIgd2lkdGg9IjM4IiBoZWlnaHQ9Ijk0IiByeD0iNiIgZmlsbD0iI2ZiOTIzYyIvPgogICAgICA8cmVjdCB4PSI1NTAiIHk9IjI3NCIgd2lkdGg9IjM4IiBoZWlnaHQ9IjEwOCIgcng9IjYiIGZpbGw9IiNmOTczMTYiLz4KICAgICAgPHJlY3QgeD0iNjA1IiB5PSIyNjQiIHdpZHRoPSIzOCIgaGVpZ2h0PSIxMTgiIHJ4PSI2IiBmaWxsPSIjZWE1ODBjIi8+CiAgICA8L3N2Zz4=" alt="Digital Jamana Business Hub Dashboard" class="w-full aspect-[8/5] object-contain block bg-white">
+                                    <div class="p-4 grid grid-cols-3 gap-2 text-center bg-mint-50/70 text-xs">
+                                        <div class="bg-white rounded-xl p-2.5 border border-mint-200">
+                                            <div class="font-extrabold text-orange-600">2000+</div>
+                                            <div class="text-mint-800 font-semibold">Websites</div>
+                                        </div>
+                                        <div class="bg-white rounded-xl p-2.5 border border-mint-200">
+                                            <div class="font-extrabold text-mint-700">6+</div>
+                                            <div class="text-mint-800 font-semibold">Softwares</div>
+                                        </div>
+                                        <div class="bg-white rounded-xl p-2.5 border border-mint-200">
+                                            <div class="font-extrabold text-orange-600">Since 2022</div>
+                                            <div class="text-mint-800 font-semibold">1st July</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: Business Websites -->
+                    <div class="hero-slide py-9 sm:py-11 lg:py-12">
+                        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mint-200/80 border border-mint-400 text-mint-900 text-xs font-bold uppercase tracking-wider mb-3.5">
+                                    <i class="fa-solid fa-laptop-code text-orange-600"></i> 2000+ Websites Delivered
+                                </span>
+                                <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight text-mint-900">
+                                    High-Impact <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">Website Design</span> That Converts Visitors
+                                </h1>
+                                <p class="mt-4 text-base text-mint-800 leading-relaxed max-w-xl">
+                                    Turn searchers into paying customers with fast, mobile-first corporate sites, catalogs, and lead portals—complete with WhatsApp &amp; call conversion flows.
+                                </p>
+                                <div class="mt-6 flex flex-wrap gap-3">
+                                    <button type="button" onclick="openInquiry('Business Website Design')" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold shadow-lg shadow-orange-600/25 transition inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-laptop-code text-sm"></i>
+                                        <span>Get Website Quote</span>
+                                    </button>
+                                    <button type="button" onclick="navigate('domain')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-mint-100 border border-mint-300 text-mint-900 font-bold transition shadow-sm">
+                                        Claim Domain
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-2xl overflow-hidden border-2 border-mint-200 bg-white shadow-glow">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2VhNTgwYyIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNmNTllMGIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE2NjUzNCIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9InVybCgjZzIpIi8+CiAgICAgIDxjaXJjbGUgY3g9IjE0MCIgY3k9IjExMCIgcj0iMTMwIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMTQiLz4KICAgICAgPCEtLSBMYXB0b3AgbW9ja3VwIC0tPgogICAgICA8cmVjdCB4PSI2NSIgeT0iOTUiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzEwIiByeD0iMTgiIGZpbGw9IiMwZjE3MmEiLz4KICAgICAgPHJlY3QgeD0iODMiIHk9IjExMyIgd2lkdGg9IjQ4NCIgaGVpZ2h0PSIyNzQiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTEzIiB3aWR0aD0iNDg0IiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNmMGZkZjQiLz4KICAgICAgPHJlY3QgeD0iODMiIHk9IjEzOCIgd2lkdGg9IjQ4NCIgaGVpZ2h0PSIxOSIgZmlsbD0iI2YwZmRmNCIvPgogICAgICA8cmVjdCB4PSIxMDMiIHk9IjEyNiIgd2lkdGg9IjkwIiBoZWlnaHQ9IjE4IiByeD0iNiIgZmlsbD0iI2VhNTgwYyIvPgogICAgICA8cmVjdCB4PSI0MjAiIHk9IjEyOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iIzg2ZWZhYyIvPgogICAgICA8cmVjdCB4PSI0ODAiIHk9IjEyOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iIzg2ZWZhYyIvPgogICAgICA8IS0tIEhlcm8gaW5zaWRlIGxhcHRvcCAtLT4KICAgICAgPHJlY3QgeD0iMTA4IiB5PSIxNzYiIHdpZHRoPSIyMzAiIGhlaWdodD0iMjQiIHJ4PSI2IiBmaWxsPSIjMTQ1MzJkIi8+CiAgICAgIDxyZWN0IHg9IjEwOCIgeT0iMjEwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE0IiByeD0iNSIgZmlsbD0iI2NiZDVlMSIvPgogICAgICA8cmVjdCB4PSIxMDgiIHk9IjIzMiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxNCIgcng9IjUiIGZpbGw9IiNjYmQ1ZTEiLz4KICAgICAgPHJlY3QgeD0iMTA4IiB5PSIyNjIiIHdpZHRoPSIxMTAiIGhlaWdodD0iMzQiIHJ4PSIxMCIgZmlsbD0iI2VhNTgwYyIvPgogICAgICA8dGV4dCB4PSIxMjgiIHk9IjI4MyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZiI+R2V0IFF1b3RlPC90ZXh0PgogICAgICA8cmVjdCB4PSIzNjYiIHk9IjE3NCIgd2lkdGg9IjE3NiIgaGVpZ2h0PSIxMjQiIHJ4PSIxNCIgZmlsbD0iI2RjZmNlNyIvPgogICAgICA8Y2lyY2xlIGN4PSI0NTQiIGN5PSIyMzYiIHI9IjM0IiBmaWxsPSIjMTZhMzRhIi8+CiAgICAgIDxwYXRoIGQ9Ik00MzggMjM2bDExIDExIDIyLTIyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgIDwhLS0gQm90dG9tIGNhcmRzIC0tPgogICAgICA8cmVjdCB4PSIxMDgiIHk9IjMxNiIgd2lkdGg9IjEzNiIgaGVpZ2h0PSI1NCIgcng9IjEwIiBmaWxsPSIjZmZmN2VkIi8+CiAgICAgIDxyZWN0IHg9IjI1OCIgeT0iMzE2IiB3aWR0aD0iMTM2IiBoZWlnaHQ9IjU0IiByeD0iMTAiIGZpbGw9IiNmMGZkZjQiLz4KICAgICAgPHJlY3QgeD0iNDA4IiB5PSIzMTYiIHdpZHRoPSIxMzQiIGhlaWdodD0iNTQiIHJ4PSIxMCIgZmlsbD0iI2ZmZjdlZCIvPgogICAgICA8IS0tIExhcHRvcCBiYXNlIC0tPgogICAgICA8cmVjdCB4PSIzNSIgeT0iNDA1IiB3aWR0aD0iNTgwIiBoZWlnaHQ9IjE4IiByeD0iOSIgZmlsbD0iI2UyZThmMCIvPgogICAgICA8IS0tIE1vYmlsZSBtb2NrdXAgb3ZlcmxhcHBpbmcgcmlnaHQgLS0+CiAgICAgIDxyZWN0IHg9IjU0NSIgeT0iMTM1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjMxMCIgcng9IjI4IiBmaWxsPSIjMTQ1MzJkIi8+CiAgICAgIDxyZWN0IHg9IjU1NyIgeT0iMTQ5IiB3aWR0aD0iMTY2IiBoZWlnaHQ9IjI4MiIgcng9IjIwIiBmaWxsPSIjZmZmZmZmIi8+CiAgICAgIDxyZWN0IHg9IjYxMiIgeT0iMTU3IiB3aWR0aD0iNTYiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNjYmQ1ZTEiLz4KICAgICAgPHJlY3QgeD0iNTc0IiB5PSIxODIiIHdpZHRoPSIxMzIiIGhlaWdodD0iNzIiIHJ4PSIxMiIgZmlsbD0iI2VhNTgwYyIvPgogICAgICA8dGV4dCB4PSI1ODgiIHk9IjIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZiI+TW9iaWxlIFJlYWR5PC90ZXh0PgogICAgICA8dGV4dCB4PSI1ODgiIHk9IjIzNiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZmZlZGQ1Ij5TRU8gKyBXaGF0c0FwcDwvdGV4dD4KICAgICAgPHJlY3QgeD0iNTc0IiB5PSIyNjgiIHdpZHRoPSIxMzIiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2YwZmRmNCIvPgogICAgICA8cmVjdCB4PSI1NzQiIHk9IjMyNCIgd2lkdGg9IjEzMiIgaGVpZ2h0PSI0NCIgcng9IjEwIiBmaWxsPSIjZmZmN2VkIi8+CiAgICAgIDxyZWN0IHg9IjU3NCIgeT0iMzgyIiB3aWR0aD0iMTMyIiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiMxNmEzNGEiLz4KICAgICAgPHRleHQgeD0iNjA2IiB5PSI0MDIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiPkNhbGwgTm93PC90ZXh0PgogICAgPC9zdmc+" alt="Responsive Website Design on Laptop and Mobile" class="w-full aspect-[8/5] object-contain block bg-white">
+                                    <div class="p-4 text-xs text-mint-800 flex items-center justify-between bg-mint-50/70">
+                                        <span class="font-bold text-mint-900"><i class="fa-solid fa-check-circle text-orange-600 mr-1.5"></i>Responsive UI &amp; SSL</span>
+                                        <span class="font-bold text-mint-700">Fast Launch</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Ready Business Software & TMS -->
+                    <div class="hero-slide py-9 sm:py-11 lg:py-12">
+                        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 border border-orange-300 text-orange-700 text-xs font-bold uppercase tracking-wider mb-3.5">
+                                    <i class="fa-solid fa-layer-group text-orange-600"></i> 6+ Business Software Suites
+                                </span>
+                                <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight text-mint-900">
+                                    Proven <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">Business Software</span> Including Flagship TMS
+                                </h1>
+                                <p class="mt-4 text-base text-mint-800 leading-relaxed max-w-xl">
+                                    Eliminate spreadsheet errors and manual delays with our TMS Software, billing, inventory, CRM, and accounting tools built for daily speed.
+                                </p>
+                                <div class="mt-6 flex flex-wrap gap-3">
+                                    <button type="button" onclick="openInquiry('TMS Software')" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold shadow-lg shadow-orange-600/25 transition inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-play-circle text-sm"></i>
+                                        <span>Book Software Demo</span>
+                                    </button>
+                                    <button type="button" onclick="navigate('services')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-mint-100 border border-mint-300 text-mint-900 font-bold transition shadow-sm">
+                                        View Modules
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-2xl overflow-hidden border-2 border-mint-200 bg-white shadow-glow">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnMyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzE2NjUzNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNTgwM2QiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2VhNTgwYyIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9InVybCgjZzMpIi8+CiAgICAgIDxjaXJjbGUgY3g9IjY5MCIgY3k9IjQwMCIgcj0iMTYwIiBmaWxsPSIjZmVkN2FhIiBmaWxsLW9wYWNpdHk9IjAuMTgiLz4KICAgICAgPCEtLSBNYWluIFRNUyBjYXJkIC0tPgogICAgICA8cmVjdCB4PSI2NCIgeT0iNjQiIHdpZHRoPSI2NzIiIGhlaWdodD0iMzcyIiByeD0iMjIiIGZpbGw9IiNmZmZmZmYiLz4KICAgICAgPHJlY3QgeD0iOTQiIHk9IjkyIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmY3ZWQiIHN0cm9rZT0iI2ZkYmE3NCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgICAgPHRleHQgeD0iMTEyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjMjQxMGMiPlRNUyBTT0ZUV0FSRSB2NC4yPC90ZXh0PgogICAgICA8cmVjdCB4PSI1OTAiIHk9IjkyIiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNkY2ZjZTciLz4KICAgICAgPHRleHQgeD0iNjEwIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxNjY1MzQiPjEwMCsgTGl2ZTwvdGV4dD4KICAgICAgPCEtLSBUd28gc3VtbWFyeSBwYW5lbHMgLS0+CiAgICAgIDxyZWN0IHg9Ijk0IiB5PSIxNDIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMTA2IiByeD0iMTYiIGZpbGw9IiNmMGZkZjQiIHN0cm9rZT0iIzg2ZWZhYyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjExOCIgeT0iMTc2IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTY2NTM0Ij5UUklQICZhbXA7IEZMRUVUIERJU1BBVENIPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTgiIHk9IjIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzE0NTMyZCI+UmVhbC1UaW1lPC90ZXh0PgogICAgICA8cmVjdCB4PSI0MDYiIHk9IjE0MiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxMDYiIHJ4PSIxNiIgZmlsbD0iI2ZmZjdlZCIgc3Ryb2tlPSIjZmRiYTc0IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNDMwIiB5PSIxNzYiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjMjQxMGMiPkdTVCBCSUxMSU5HICZhbXA7IExFREdFUlM8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjQzMCIgeT0iMjE4IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZWE1ODBjIj5BdXRvbWF0ZWQ8L3RleHQ+CiAgICAgIDwhLS0gVGFibGUgcm93cyAtLT4KICAgICAgPHJlY3QgeD0iOTQiIHk9IjI3MCIgd2lkdGg9IjYxMiIgaGVpZ2h0PSIxMzYiIHJ4PSIxNCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgICA8cmVjdCB4PSIxMTgiIHk9IjI5NCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxOCIgcng9IjYiIGZpbGw9IiNiYmY3ZDAiLz4KICAgICAgPHJlY3QgeD0iMjcyIiB5PSIyOTQiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTgiIHJ4PSI2IiBmaWxsPSIjY2JkNWUxIi8+CiAgICAgIDxyZWN0IHg9IjU5MCIgeT0iMjk0IiB3aWR0aD0iOTAiIGhlaWdodD0iMjIiIHJ4PSIxMSIgZmlsbD0iIzIyYzU1ZSIvPgogICAgICA8dGV4dCB4PSI2MTMiIHk9IjMwOSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2ZmZiI+QWN0aXZlPC90ZXh0PgogICAgICA8bGluZSB4MT0iMTE4IiB5MT0iMzMwIiB4Mj0iNjgyIiB5Mj0iMzMwIiBzdHJva2U9IiNlMmU4ZjAiLz4KICAgICAgPHJlY3QgeD0iMTE4IiB5PSIzNDgiIHdpZHRoPSIxNTAiIGhlaWdodD0iMTgiIHJ4PSI2IiBmaWxsPSIjZmVkN2FhIi8+CiAgICAgIDxyZWN0IHg9IjI5MiIgeT0iMzQ4IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjE4IiByeD0iNiIgZmlsbD0iI2NiZDVlMSIvPgogICAgICA8cmVjdCB4PSI1OTAiIHk9IjM0OCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjIyIiByeD0iMTEiIGZpbGw9IiNlYTU4MGMiLz4KICAgICAgPHRleHQgeD0iNjEyIiB5PSIzNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmYiPkJpbGxlZDwvdGV4dD4KICAgIDwvc3ZnPg==" alt="TMS Business Software Flagship Dashboard" class="w-full aspect-[8/5] object-contain block bg-white">
+                                    <div class="p-4 text-xs text-mint-800 flex items-center justify-between bg-mint-50/70">
+                                        <span class="font-bold text-mint-900"><i class="fa-solid fa-check-circle text-mint-700 mr-1.5"></i>100+ Active TMS Users</span>
+                                        <span class="font-bold text-orange-600">Daily Reports</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Customized Software Engineering -->
+                    <div class="hero-slide py-9 sm:py-11 lg:py-12">
+                        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mint-200/80 border border-mint-400 text-mint-900 text-xs font-bold uppercase tracking-wider mb-3.5">
+                                    <i class="fa-solid fa-sliders text-orange-600"></i> Tailored to Your Workflow
+                                </span>
+                                <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight text-mint-900">
+                                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">Customized Software</span> Designed Around Your Business
+                                </h1>
+                                <p class="mt-4 text-base text-mint-800 leading-relaxed max-w-xl">
+                                    Every business has unique rules. We engineer custom ERP, CRM, portals, and automation at minimum, reasonable prices with direct support.
+                                </p>
+                                <div class="mt-6 flex flex-wrap gap-3">
+                                    <button type="button" onclick="navigate('contact')" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold shadow-lg shadow-orange-600/25 transition inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-comments text-sm"></i>
+                                        <span>Discuss Custom Build</span>
+                                    </button>
+                                    <button type="button" onclick="navigate('about')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-mint-100 border border-mint-300 text-mint-900 font-bold transition shadow-sm">
+                                        Meet Our Leadership
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-2xl overflow-hidden border-2 border-mint-200 bg-white shadow-glow">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnNCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiMxNDUzMmQiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE1ODAzZCIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9InVybCgjZzQpIi8+CiAgICAgIDwhLS0gQ29ubmVjdGVkIHdvcmtmbG93IG5vZGVzIC0tPgogICAgICA8bGluZSB4MT0iMjEwIiB5MT0iMTYwIiB4Mj0iNDAwIiB5Mj0iMjUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIgc3Ryb2tlLW9wYWNpdHk9IjAuNyIvPgogICAgICA8bGluZSB4MT0iNTkwIiB5MT0iMTYwIiB4Mj0iNDAwIiB5Mj0iMjUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIgc3Ryb2tlLW9wYWNpdHk9IjAuNyIvPgogICAgICA8bGluZSB4MT0iMjEwIiB5MT0iMzQ1IiB4Mj0iNDAwIiB5Mj0iMjUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIgc3Ryb2tlLW9wYWNpdHk9IjAuNyIvPgogICAgICA8bGluZSB4MT0iNTkwIiB5MT0iMzQ1IiB4Mj0iNDAwIiB5Mj0iMjUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIgc3Ryb2tlLW9wYWNpdHk9IjAuNyIvPgogICAgICA8IS0tIENlbnRlciBodWIgLS0+CiAgICAgIDxjaXJjbGUgY3g9IjQwMCIgY3k9IjI1MCIgcj0iODgiIGZpbGw9IiNmZmZmZmYiLz4KICAgICAgPGNpcmNsZSBjeD0iNDAwIiBjeT0iMjUwIiByPSI3NCIgZmlsbD0iI2ZmZjdlZCIgc3Ryb2tlPSIjZWE1ODBjIiBzdHJva2Utd2lkdGg9IjQiLz4KICAgICAgPHRleHQgeD0iNDAwIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxNDUzMmQiPkNVU1RPTTwvdGV4dD4KICAgICAgPHRleHQgeD0iNDAwIiB5PSIyNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlYTU4MGMiPkVSUCAvIENSTTwvdGV4dD4KICAgICAgPCEtLSBDb3JuZXIgY2FyZHMgLS0+CiAgICAgIDxyZWN0IHg9Ijg1IiB5PSIxMDIiIHdpZHRoPSIxODAiIGhlaWdodD0iOTYiIHJ4PSIxOCIgZmlsbD0iI2ZmZmZmZiIvPgogICAgICA8dGV4dCB4PSIxNzUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzE0NTMyZCI+QmlsbGluZyAmYW1wOyBHU1Q8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjE3NSIgeT0iMTY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxNjY1MzQiPkN1c3RvbSBSdWxlczwvdGV4dD4KICAgICAgPHJlY3QgeD0iNTM1IiB5PSIxMDIiIHdpZHRoPSIxODAiIGhlaWdodD0iOTYiIHJ4PSIxOCIgZmlsbD0iI2ZmZmZmZiIvPgogICAgICA8dGV4dCB4PSI2MjUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2VhNTgwYyI+SW52ZW50b3J5PC90ZXh0PgogICAgICA8dGV4dCB4PSI2MjUiIHk9IjE2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjOWEzNDEyIj5MaXZlIFN0b2NrIFN5bmM8L3RleHQ+CiAgICAgIDxyZWN0IHg9Ijg1IiB5PSIzMDIiIHdpZHRoPSIxODAiIGhlaWdodD0iOTYiIHJ4PSIxOCIgZmlsbD0iI2ZmZmZmZiIvPgogICAgICA8dGV4dCB4PSIxNzUiIHk9IjM0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2VhNTgwYyI+V2ViIFBvcnRhbHM8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjE3NSIgeT0iMzY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM5YTM0MTIiPlJvbGUgQWNjZXNzPC90ZXh0PgogICAgICA8cmVjdCB4PSI1MzUiIHk9IjMwMiIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI5NiIgcng9IjE4IiBmaWxsPSIjZmZmZmZmIi8+CiAgICAgIDx0ZXh0IHg9IjYyNSIgeT0iMzQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTQ1MzJkIj5SZXBvcnRzPC90ZXh0PgogICAgICA8dGV4dCB4PSI2MjUiIHk9IjM2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTY2NTM0Ij5QREYgJmFtcDsgRXhjZWw8L3RleHQ+CiAgICA8L3N2Zz4=" alt="Customized ERP and CRM Software Architecture" class="w-full aspect-[8/5] object-contain block bg-white">
+                                    <div class="p-4 text-xs text-mint-800 flex items-center justify-between bg-mint-50/70">
+                                        <span class="font-bold text-mint-900"><i class="fa-solid fa-check-circle text-orange-600 mr-1.5"></i>Founder-Led Quality</span>
+                                        <span class="font-bold text-mint-700">Fair Pricing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- Key Metrics Strip -->
+            <div class="bg-white border-b border-mint-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-orange-600 tracking-tight">2000+</div>
+                        <div class="text-xs sm:text-sm font-semibold text-mint-800 mt-1">Websites Delivered</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-mint-700 tracking-tight">6+</div>
+                        <div class="text-xs sm:text-sm font-semibold text-mint-800 mt-1">Business Softwares</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-orange-600 tracking-tight">1st July 2022</div>
+                        <div class="text-xs sm:text-sm font-semibold text-mint-800 mt-1">Serving Since</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-mint-700 tracking-tight">Custom</div>
+                        <div class="text-xs sm:text-sm font-semibold text-mint-800 mt-1">Tailored IT Solutions</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Offerings -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="text-center max-w-2xl mx-auto mb-9">
+                    <span class="inline-flex items-center gap-1.5 text-orange-600 font-bold text-xs uppercase tracking-[0.18em]">
+                        <i class="fa-solid fa-spider"></i> What We Do
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-mint-900 mt-2 tracking-tight">Complete Digital Solutions Under One Roof</h2>
+                    <p class="text-mint-800 mt-3 text-base">From battle-tested TMS software to custom websites and domains, everything is delivered with honest pricing.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-7">
+                    <div class="group bg-white rounded-2xl p-6 border border-mint-200 shadow-soft hover:shadow-card-hover hover:border-orange-300 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl mb-3.5 group-hover:bg-orange-600 group-hover:text-white transition">
+                                <i class="fa-solid fa-spider"></i>
+                            </div>
+                            <div class="inline-block text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-2">Flagship Product</div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-3">TMS Software</h3>
+                            <p class="text-mint-800 text-sm leading-relaxed">Our proven Transport Management System powers <strong>100+ active clients</strong> for trip sheets, billing, fleet tracking, and automated daily reporting.</p>
+                        </div>
+                        <button type="button" onclick="openInquiry('TMS Software')" class="mt-6 inline-flex items-center gap-2 text-orange-600 font-bold text-sm group-hover:gap-3 transition-all">
+                            Book a Demo <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-mint-200 shadow-soft hover:shadow-card-hover hover:border-orange-300 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-mint-100 text-mint-700 flex items-center justify-center text-xl mb-3.5 group-hover:bg-mint-700 group-hover:text-orange-200 transition">
+                                <i class="fa-solid fa-spider"></i>
+                            </div>
+                            <div class="inline-block text-[11px] font-bold uppercase tracking-wider text-mint-700 mb-2">Tailored Engineering</div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-3">Custom Business Software</h3>
+                            <p class="text-mint-800 text-sm leading-relaxed">Billing, inventory, CRM, and workflow tools engineered specifically for your team—without paying for bloated features you don't need.</p>
+                        </div>
+                        <button type="button" onclick="openInquiry('Custom Business Software')" class="mt-6 inline-flex items-center gap-2 text-orange-600 font-bold text-sm group-hover:gap-3 transition-all">
+                            Request Quote <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-mint-200 shadow-soft hover:shadow-card-hover hover:border-orange-300 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl mb-3.5 group-hover:bg-orange-600 group-hover:text-white transition">
+                                <i class="fa-solid fa-spider"></i>
+                            </div>
+                            <div class="inline-block text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-2">Online Presence</div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-3">Web Design &amp; Domains</h3>
+                            <p class="text-mint-800 text-sm leading-relaxed">Mobile-first corporate websites paired with seamless <span class="font-mono text-xs">.com</span>, <span class="font-mono text-xs">.in</span>, <span class="font-mono text-xs">.co.in</span>, and <span class="font-mono text-xs">.org</span> domain purchase and SSL setup.</p>
+                        </div>
+                        <button type="button" onclick="navigate('domain')" class="mt-6 inline-flex items-center gap-2 text-orange-600 font-bold text-sm group-hover:gap-3 transition-all">
+                            Find Your Domain <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us Band -->
+            <div class="bg-mint-100/70 border-y border-mint-200 bg-grid-light">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5">
+                        <span class="inline-flex items-center gap-1.5 text-orange-600 font-bold text-xs uppercase tracking-[0.18em]">
+                            <i class="fa-solid fa-spider"></i> Why Nizcita
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-mint-900 mt-2 tracking-tight">Built for Practical Results &amp; Fair Budgets</h2>
+                        <p class="text-mint-800 mt-4 leading-relaxed">
+                            Growing businesses need dependable technology without confusing contracts or inflated retainers. You talk directly with the people building and supporting your software.
+                        </p>
+                        <div class="mt-7">
+                            <button type="button" onclick="navigate('about')" class="px-6 py-3 rounded-xl bg-mint-800 hover:bg-orange-600 text-white text-sm font-bold transition shadow-sm">
+                                Learn About Us
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+                        <div class="bg-white border border-mint-200 rounded-2xl p-6 shadow-soft">
+                            <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center mb-4"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="font-bold text-mint-900 mb-1.5">Minimum, Reasonable Pricing</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed">Transparent quotes tailored to your exact scope so you never overpay for unused modules.</p>
+                        </div>
+                        <div class="bg-white border border-mint-200 rounded-2xl p-6 shadow-soft">
+                            <div class="w-10 h-10 rounded-lg bg-mint-100 text-mint-700 flex items-center justify-center mb-4"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="font-bold text-mint-900 mb-1.5">Direct Call &amp; WhatsApp Access</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed">Quick responses directly on <strong class="text-mint-900">+91 99169 70401</strong>—no ticket queues or slow handoffs.</p>
+                        </div>
+                        <div class="bg-white border border-mint-200 rounded-2xl p-6 shadow-soft">
+                            <div class="w-10 h-10 rounded-lg bg-mint-100 text-mint-700 flex items-center justify-center mb-4"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="font-bold text-mint-900 mb-1.5">Proven in Daily Operations</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed">Backed by the real-world reliability of our TMS Software serving 100+ active clients.</p>
+                        </div>
+                        <div class="bg-white border border-mint-200 rounded-2xl p-6 shadow-soft">
+                            <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center mb-4"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="font-bold text-mint-900 mb-1.5">Fast Turnaround &amp; Launch</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed">Domain registration, DNS, SSL, and clean responsive design handled smoothly end to end.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Banner -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-mint-200 via-mint-100 to-orange-100 text-mint-900 p-6 sm:p-9 lg:p-10 shadow-soft border border-mint-300">
+                    <div class="pointer-events-none absolute -right-16 -top-16 w-72 h-72 bg-orange-300/40 rounded-full blur-3xl"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                        <div class="max-w-xl">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-mint-900">Ready to build your software or website?</h2>
+                            <p class="text-mint-800 mt-3 text-base sm:text-lg">Get a free, no-obligation estimate in minutes via WhatsApp or our quick inquiry form.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-3.5 shrink-0">
+                            <a href="https://wa.me/919916970401?text=Hi%20Nizcita%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20my%20project." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-extrabold transition inline-flex items-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Now
+                            </a>
+                            <button type="button" onclick="navigate('contact')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-mint-50 border border-mint-300 text-mint-900 font-bold transition shadow-sm">
+                                Contact Form
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT PAGE ==================== -->
+        <section id="page-about" class="page-section">
+            <div class="bg-web-hero text-mint-900 py-8 sm:py-10 border-b border-mint-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6">
+                        <span class="inline-flex items-center gap-1.5 text-orange-600 font-bold text-xs uppercase tracking-[0.18em]">
+                            <i class="fa-solid fa-spider"></i> About Us
+                        </span>
+                        <h1 class="text-4xl sm:text-5xl font-extrabold mt-2 tracking-tight">Nizcita Technologies</h1>
+                        <p class="text-mint-800 mt-4 max-w-xl text-lg leading-relaxed">Dependable, custom-built software and modern business websites delivered at honest, business-friendly prices.</p>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <div id="about-banner-slider" class="max-w-[560px] lg:ml-auto py-1 flex flex-col justify-between min-h-[135px]">
+                            <div class="relative overflow-hidden">
+                                
+                                <div class="hero-slide-text active" data-idx="0">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-chart-line"></i> 1 of 3 · Business Growth
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">Why Websites & Software Are Essential for Growth</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">Modern customers search online before they ever call. A fast website and reliable software turn everyday inquiries into repeat business while cutting manual errors.</p>
+                                </div>
+                                <div class="hero-slide-text" data-idx="1">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-shield-halved"></i> 2 of 3 · Customer Trust
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">Instant Information at Your Customers' Fingertips</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">Everyone expects clear pricing, live updates, and quick responses on their phone. Digital presence builds immediate credibility that brochures alone cannot match.</p>
+                                </div>
+                                <div class="hero-slide-text" data-idx="2">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-gears"></i> 3 of 3 · Proven Track Record
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">Serving Businesses Since 1st July 2022</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">With 2000+ websites and 6+ software suites delivered under Founder & CEO Mr. Lokesh G S, Nizcita Technologies keeps operations simple and affordable.</p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-12 grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-7">
+                    <h2 class="text-3xl font-extrabold text-mint-900 tracking-tight mb-4">Top All-in-One Company in the IT Industry</h2>
+                    <p class="text-mint-800 leading-relaxed mb-4 text-base">
+                        We started our service on <strong>1st July 2022</strong>, and till now <strong>Nizcita Technologies</strong> has delivered <strong>2000+ websites</strong> and <strong>6+ softwares</strong> for businesses—combining standard platforms with customized software tailored to each client.
+                    </p>
+                    <p class="text-mint-800 leading-relaxed mb-6 text-base">
+                        Led by <strong>Mr. Lokesh G S — Founder and CEO of Nizcita Technologies</strong>, we help businesses embrace the Digital Jamana with fast websites, reliable operations software, and direct human support.
+                    </p>
+
+                    <div class="bg-white border-2 border-orange-200 rounded-2xl p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-soft">
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-orange-600">Leadership</div>
+                            <div class="text-xl font-extrabold text-mint-900 mt-0.5">Mr. Lokesh G S</div>
+                            <div class="text-sm font-semibold text-mint-700">Founder and CEO, Nizcita Technologies</div>
+                        </div>
+                        <div class="flex gap-2.5">
+                            <a href="tel:+919916970401" class="px-4 py-2 rounded-xl bg-mint-800 hover:bg-mint-900 text-white text-xs font-bold inline-flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-phone"></i> Call
+                            </a>
+                            <a href="https://wa.me/919916970401" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold inline-flex items-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="bg-white border border-mint-200 rounded-xl p-4 shadow-soft">
+                            <div class="text-2xl font-extrabold text-orange-600">1st July 2022</div>
+                            <div class="text-xs font-bold text-mint-800 mt-1">Service Launch Date</div>
+                        </div>
+                        <div class="bg-white border border-mint-200 rounded-xl p-4 shadow-soft">
+                            <div class="text-2xl font-extrabold text-mint-700">2000+</div>
+                            <div class="text-xs font-bold text-mint-800 mt-1">Websites Built</div>
+                        </div>
+                        <div class="bg-white border border-mint-200 rounded-xl p-4 shadow-soft">
+                            <div class="text-2xl font-extrabold text-orange-600">6+</div>
+                            <div class="text-xs font-bold text-mint-800 mt-1">Business Softwares</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white border border-mint-200 rounded-2xl p-8 shadow-soft">
+                    <h3 class="text-xl font-bold text-mint-900 mb-3.5">How We Work</h3>
+                    <div class="space-y-6 relative before:content-[''] before:absolute before:left-[17px] before:top-4 before:bottom-4 before:w-0.5 before:bg-mint-200">
+                        <div class="flex gap-4 relative">
+                            <div class="w-9 h-9 rounded-full bg-orange-600 text-white font-bold text-sm flex items-center justify-center shrink-0 ring-4 ring-white z-10">1</div>
+                            <div>
+                                <h4 class="font-bold text-mint-900">Understand Your Requirement</h4>
+                                <p class="text-sm text-mint-800 mt-1">We connect via call or WhatsApp, map your exact workflow, and agree on a clear, minimum-cost quote.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 relative">
+                            <div class="w-9 h-9 rounded-full bg-orange-600 text-white font-bold text-sm flex items-center justify-center shrink-0 ring-4 ring-white z-10">2</div>
+                            <div>
+                                <h4 class="font-bold text-mint-900">Design &amp; Build</h4>
+                                <p class="text-sm text-mint-800 mt-1">We craft clean, fast, mobile-ready interfaces and dependable software built for daily business speed.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 relative">
+                            <div class="w-9 h-9 rounded-full bg-mint-700 text-orange-200 font-bold text-sm flex items-center justify-center shrink-0 ring-4 ring-white z-10">3</div>
+                            <div>
+                                <h4 class="font-bold text-mint-900">Launch &amp; Ongoing Support</h4>
+                                <p class="text-sm text-mint-800 mt-1">Domain setup, SSL, deployment, and responsive support directly whenever you need updates.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SERVICES PAGE ==================== -->
+        <section id="page-services" class="page-section">
+            <div class="bg-web-hero text-mint-900 py-8 sm:py-10 border-b border-mint-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6">
+                        <span class="inline-flex items-center gap-1.5 text-orange-600 font-bold text-xs uppercase tracking-[0.18em]">
+                            <i class="fa-solid fa-spider"></i> Services &amp; Portfolio
+                        </span>
+                        <h1 class="text-4xl sm:text-5xl font-extrabold mt-2 tracking-tight">What We Build</h1>
+                        <p class="text-mint-800 mt-4 max-w-xl text-lg">Filter by category and send a pre-filled inquiry directly to our team on WhatsApp.</p>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <div id="services-banner-slider" class="max-w-[560px] lg:ml-auto py-1 flex flex-col justify-between min-h-[135px]">
+                            <div class="relative overflow-hidden">
+                                
+                                <div class="hero-slide-text active" data-idx="0">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-truck-fast"></i> 1 of 3 · Flagship TMS
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">TMS Software Trusted by 100+ Active Clients</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">Automate trip sheets, LR billing, fleet ledgers, and daily profit reports—built for speed so your team spends less time on spreadsheets.</p>
+                                </div>
+                                <div class="hero-slide-text" data-idx="1">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-laptop-code"></i> 2 of 3 · Web & Domains
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">High-Converting Websites + .com / .in / .co.in / .org</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">Mobile-first business sites paired with SSL, WhatsApp lead routing, and hassle-free domain setup so customers find you effortlessly.</p>
+                                </div>
+                                <div class="hero-slide-text" data-idx="2">
+                                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1.5">
+                                        <i class="fa-solid fa-sliders"></i> 3 of 3 · Custom ERP & CRM
+                                    </div>
+                                    <div class="text-base sm:text-lg font-extrabold text-mint-900 leading-snug mb-1.5">Customized Software Without Bloated Costs</div>
+                                    <p class="text-xs sm:text-sm text-mint-800 leading-relaxed">Tailored billing, inventory, and portal workflows engineered around your exact rules—backed by direct call and WhatsApp support.</p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <!-- Category Filters -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-10" role="tablist" aria-label="Service categories">
+                    <button type="button" onclick="filterServices('all', this)" class="srv-filter px-5 py-2.5 rounded-xl text-sm font-bold bg-orange-600 text-white shadow-sm transition">All Services</button>
+                    <button type="button" onclick="filterServices('software', this)" class="srv-filter px-5 py-2.5 rounded-xl text-sm font-bold bg-white border border-mint-200 text-mint-900 hover:bg-mint-100 transition">Software</button>
+                    <button type="button" onclick="filterServices('web', this)" class="srv-filter px-5 py-2.5 rounded-xl text-sm font-bold bg-white border border-mint-200 text-mint-900 hover:bg-mint-100 transition">Web Design</button>
+                    <button type="button" onclick="filterServices('domain', this)" class="srv-filter px-5 py-2.5 rounded-xl text-sm font-bold bg-white border border-mint-200 text-mint-900 hover:bg-mint-100 transition">Domains</button>
+                </div>
+
+                <!-- Cards Grid -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                    <div class="srv-card bg-white rounded-2xl p-7 border border-mint-200 shadow-soft hover:shadow-card-hover transition flex flex-col justify-between" data-cat="software">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-lg"><i class="fa-solid fa-spider"></i></div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-orange-700 bg-orange-50 border border-orange-200 px-2.5 py-1 rounded-full">100+ Clients Live</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-2">TMS Software</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed mb-5">Complete Transport Management System handling trips, billing, fleet records, driver tracking, expenses, and automated reports.</p>
+                            <ul class="text-xs text-mint-800 space-y-2 mb-3.5">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Trip sheets &amp; LR billing</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Fleet &amp; driver ledger management</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Daily profit &amp; summary reports</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openInquiry('TMS Software')" class="w-full py-3 rounded-xl bg-mint-800 hover:bg-orange-600 text-white text-sm font-bold transition">Inquire for TMS Demo</button>
+                    </div>
+
+                    <div class="srv-card bg-white rounded-2xl p-7 border border-mint-200 shadow-soft hover:shadow-card-hover transition flex flex-col justify-between" data-cat="software">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-10 h-10 rounded-lg bg-mint-100 text-mint-700 flex items-center justify-center text-lg"><i class="fa-solid fa-spider"></i></div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-mint-800 bg-mint-50 border border-mint-200 px-2.5 py-1 rounded-full">Custom Built</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-2">Custom Business Software</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed mb-5">Tailored billing, inventory, CRM, or workflow automation software designed specifically for your business at minimum price.</p>
+                            <ul class="text-xs text-mint-800 space-y-2 mb-3.5">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Built around your exact process</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Role-based staff access</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Exportable PDF &amp; Excel reports</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openInquiry('Custom Software Development')" class="w-full py-3 rounded-xl bg-mint-800 hover:bg-orange-600 text-white text-sm font-bold transition">Inquire Now</button>
+                    </div>
+
+                    <div class="srv-card bg-white rounded-2xl p-7 border border-mint-200 shadow-soft hover:shadow-card-hover transition flex flex-col justify-between" data-cat="web">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-lg"><i class="fa-solid fa-spider"></i></div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-orange-700 bg-orange-50 border border-orange-200 px-2.5 py-1 rounded-full">Web Design</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-2">Corporate &amp; Business Websites</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed mb-5">Fast, mobile-responsive, SEO-ready websites crafted to build trust and convert visitors into direct WhatsApp and phone leads.</p>
+                            <ul class="text-xs text-mint-800 space-y-2 mb-3.5">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Mobile-first responsive layouts</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Direct Call &amp; WhatsApp integration</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> On-page SEO fundamentals</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openInquiry('Business Website Design')" class="w-full py-3 rounded-xl bg-mint-800 hover:bg-orange-600 text-white text-sm font-bold transition">Inquire Now</button>
+                    </div>
+
+                    <div class="srv-card bg-white rounded-2xl p-7 border border-mint-200 shadow-soft hover:shadow-card-hover transition flex flex-col justify-between" data-cat="web">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-10 h-10 rounded-lg bg-mint-100 text-mint-700 flex items-center justify-center text-lg"><i class="fa-solid fa-spider"></i></div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-mint-800 bg-mint-50 border border-mint-200 px-2.5 py-1 rounded-full">Web Apps</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-2">Web Portals &amp; Dashboards</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed mb-5">Interactive customer portals, admin dashboards, and online booking tools engineered for smooth everyday operations.</p>
+                            <ul class="text-xs text-mint-800 space-y-2 mb-3.5">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Clean analytics &amp; KPI views</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Secure login &amp; user roles</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Works smoothly on mobile &amp; desktop</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openInquiry('Web Portal / Dashboard')" class="w-full py-3 rounded-xl bg-mint-800 hover:bg-orange-600 text-white text-sm font-bold transition">Inquire Now</button>
+                    </div>
+
+                    <div class="srv-card bg-white rounded-2xl p-7 border border-mint-200 shadow-soft hover:shadow-card-hover transition flex flex-col justify-between" data-cat="domain">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-lg"><i class="fa-solid fa-spider"></i></div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-orange-700 bg-orange-50 border border-orange-200 px-2.5 py-1 rounded-full">Domains</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-mint-900 mb-2">Domain Purchase &amp; Setup</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed mb-5">Register <span class="font-mono text-xs">.com</span>, <span class="font-mono text-xs">.in</span>, <span class="font-mono text-xs">.co.in</span>, or <span class="font-mono text-xs">.org</span> domains with full DNS configuration and SSL setup.</p>
+                            <ul class="text-xs text-mint-800 space-y-2 mb-3.5">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Availability check via WhatsApp</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> DNS, hosting &amp; SSL configuration</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-spider text-orange-600"></i> Renewal reminders &amp; support</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="navigate('domain')" class="w-full py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-sm font-bold transition">Search Domains</button>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-mint-200 to-orange-100 rounded-2xl p-7 text-mint-900 flex flex-col justify-between shadow-soft border border-mint-300">
+                        <div>
+                            <div class="w-10 h-10 rounded-lg bg-white text-orange-600 flex items-center justify-center text-lg mb-5 shadow-sm"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="text-xl font-bold mb-2">Need Something Custom?</h3>
+                            <p class="text-sm text-mint-800 leading-relaxed">Have a specific software workflow or website idea in mind? Message us your requirement for a quick, reasonable estimate.</p>
+                        </div>
+                        <button type="button" onclick="navigate('contact')" class="mt-6 w-full py-3 rounded-xl bg-orange-600 text-white hover:bg-orange-500 text-sm font-bold transition shadow-sm">Get a Free Quote</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DOMAIN PURCHASE PAGE ==================== -->
+        <section id="page-domain" class="page-section">
+            <div class="bg-web-hero text-mint-900 py-10 sm:py-12 border-b border-mint-200 relative overflow-hidden">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-orange-100 border border-orange-300 text-orange-700 text-xs font-bold uppercase tracking-wider mb-4">
+                        <i class="fa-solid fa-spider"></i> Domain Registration
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Find &amp; Buy Your Perfect Domain</h1>
+                    <p class="text-mint-800 text-base sm:text-lg mb-8 max-w-2xl mx-auto">Enter your brand or business name below to compare <span class="font-mono font-bold text-orange-600">.com</span>, <span class="font-mono font-bold text-mint-700">.in</span>, <span class="font-mono font-bold text-orange-600">.co.in</span>, and <span class="font-mono font-bold text-mint-700">.org</span> options and request registration directly on WhatsApp.</p>
+
+                    <form onsubmit="searchDomain(event)" class="flex flex-col sm:flex-row gap-3 max-w-2xl mx-auto bg-white p-2 rounded-2xl border border-mint-300 shadow-soft">
+                        <div class="relative flex-grow flex items-center">
+                            <i class="fa-solid fa-spider text-orange-500 absolute left-4"></i>
+                            <input id="domain-input" type="text" placeholder="Enter business name (e.g. mybusiness)" class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-mint-50 text-mint-900 font-medium placeholder:text-mint-700/60 focus:outline-none focus:ring-4 focus:ring-orange-500/25" required>
+                        </div>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold shadow-md transition whitespace-nowrap inline-flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-spider"></i>
+                            <span>Search Domain</span>
+                        </button>
+                    </form>
+
+                    <div class="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs text-mint-800">
+                        <span>Try:</span>
+                        <button type="button" onclick="quickDomain('mybusiness')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-orange-100 border border-mint-200 text-mint-900 font-mono transition">mybusiness</button>
+                        <button type="button" onclick="quickDomain('nizcitademo')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-orange-100 border border-mint-200 text-mint-900 font-mono transition">nizcitademo</button>
+                        <button type="button" onclick="quickDomain('fastlogistics')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-orange-100 border border-mint-200 text-mint-900 font-mono transition">fastlogistics</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+                <div id="domain-results" class="hidden mb-16"></div>
+
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-mint-900 tracking-tight">Popular Domain Extensions</h2>
+                    <p class="text-sm text-mint-800 mt-1.5">Transparent annual rates with DNS &amp; SSL setup guidance included.</p>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                    <div class="bg-white border-2 border-orange-300 relative rounded-2xl p-5 text-center shadow-soft">
+                        <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-orange-600 text-white text-[10px] font-bold uppercase tracking-wider">Popular</span>
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.com</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Global Standard</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,899<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.in</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">India Business</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,599<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.co.in</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Commercial India</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,499<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.org</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Organizations</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.ai</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">AI & Tech Brands</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹10,649<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.io</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Startups & SaaS</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹7,259<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.tech</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Technology</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹6,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.online</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Digital Presence</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹5,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.shop</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">E-Commerce</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹5,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.store</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Online Retail</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹5,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.net</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Networks & IT</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹4,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.studio</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Creative & Design</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹4,549<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.me</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Personal Brand</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹3,939<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.live</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Events & Media</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹3,679<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.co</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Company & Startup</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹3,389<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.space</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Modern Workspace</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹3,199<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.pro</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Professionals</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹3,099<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.chat</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Community & Apps</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,999<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.blog</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Content & News</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,909<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.cloud</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Cloud & Hosting</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹2,519<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-orange-600 mt-1">.sbs</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Side Business</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹1,599<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                    <div class="bg-white border border-mint-200 hover:border-orange-300 transition rounded-2xl p-5 text-center shadow-soft">
+                        <div class="font-mono text-xl font-extrabold text-mint-700 mt-1">.cc</div>
+                        <div class="text-mint-700 text-xs mt-1 mb-2.5">Short & Memorable</div>
+                        <div class="text-xl font-extrabold text-mint-900">₹1,069<span class="text-xs font-medium text-mint-700">/yr*</span></div>
+                    </div>
+                </div>
+                <p class="text-center text-xs text-mint-700 mt-4">*Indicative annual pricing. Final live availability and exact rates are confirmed immediately when you message us on WhatsApp.</p>
+
+                <!-- Domain FAQ -->
+                <div class="mt-16 max-w-3xl mx-auto">
+                    <h3 class="text-xl font-extrabold text-mint-900 mb-5 text-center">Domain Registration FAQs</h3>
+                    <div class="space-y-3">
+                        <div class="faq-item bg-white border border-mint-200 rounded-xl overflow-hidden">
+                            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-mint-900 text-sm">
+                                <span><i class="fa-solid fa-spider text-orange-600 mr-2"></i>How do I purchase a domain through Nizcita Technologies?</span>
+                                <i class="fa-solid fa-chevron-down text-mint-600 text-xs faq-icon transition-transform"></i>
+                            </button>
+                            <div class="faq-answer px-5 text-sm text-mint-800 leading-relaxed">
+                                <p class="pb-4">Search your preferred business name above and click <strong>Buy via WhatsApp</strong> next to the extension you want. We immediately check live registry availability and confirm your registration.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item bg-white border border-mint-200 rounded-xl overflow-hidden">
+                            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-mint-900 text-sm">
+                                <span><i class="fa-solid fa-spider text-orange-600 mr-2"></i>Do you handle DNS and SSL certificate setup?</span>
+                                <i class="fa-solid fa-chevron-down text-mint-600 text-xs faq-icon transition-transform"></i>
+                            </button>
+                            <div class="faq-answer px-5 text-sm text-mint-800 leading-relaxed">
+                                <p class="pb-4">Yes. Along with domain registration, we help point your DNS records to your hosting provider and enable HTTPS/SSL so your website loads securely.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item bg-white border border-mint-200 rounded-xl overflow-hidden">
+                            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-mint-900 text-sm">
+                                <span><i class="fa-solid fa-spider text-orange-600 mr-2"></i>Can I bundle a domain with a new website?</span>
+                                <i class="fa-solid fa-chevron-down text-mint-600 text-xs faq-icon transition-transform"></i>
+                            </button>
+                            <div class="faq-answer px-5 text-sm text-mint-800 leading-relaxed">
+                                <p class="pb-4">Absolutely. Just mention that you need website design as well on WhatsApp or in our Contact form, and we'll share a combined minimum-cost quote.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT PAGE ==================== -->
+        <section id="page-contact" class="page-section">
+            <!-- Compact Professional Hero -->
+            <div class="bg-web-hero text-mint-900 py-5 sm:py-6 border-b border-mint-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 text-orange-600 font-bold text-[11px] uppercase tracking-[0.18em]">
+                            <i class="fa-solid fa-headset"></i> Contact Us
+                        </span>
+                        <h1 class="text-2xl sm:text-3xl font-extrabold mt-0.5 tracking-tight">Start Your Project</h1>
+                    </div>
+                    <p class="text-mint-800 text-sm sm:text-right max-w-md">
+                        Get a quick, honest estimate for TMS Software, custom software, website design, or domain registration.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Main Balanced Grid (Fits cleanly on desktop viewport) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
+                <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+                    <!-- Left Column: Direct Contact Details -->
+                    <div class="lg:col-span-4 flex flex-col gap-4">
+                        <div class="bg-white p-6 rounded-2xl border border-mint-200 shadow-soft flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-4 pb-3 border-b border-mint-100">
+                                    <h3 class="text-lg font-extrabold text-mint-900">Direct Contact</h3>
+                                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-mint-100 text-mint-800 text-[10px] font-bold uppercase tracking-wider">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-mint-500"></span> Online
+                                    </span>
+                                </div>
+
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <a href="tel:+919916970401" class="flex items-center gap-3 group min-w-0">
+                                            <div class="w-10 h-10 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center shrink-0 group-hover:bg-orange-600 group-hover:text-white transition"><i class="fa-solid fa-phone text-sm"></i></div>
+                                            <div class="min-w-0">
+                                                <div class="text-[10px] font-bold uppercase tracking-wider text-mint-700">Call Directly</div>
+                                                <div class="text-base font-extrabold text-mint-900 truncate">+91 99169 70401</div>
+                                            </div>
+                                        </a>
+                                        <button type="button" onclick="copyPhone()" title="Copy phone number" aria-label="Copy phone number" class="w-8 h-8 rounded-lg border border-mint-200 text-mint-700 hover:text-orange-600 hover:border-orange-300 flex items-center justify-center shrink-0 transition">
+                                            <i class="fa-regular fa-copy text-xs"></i>
+                                        </button>
+                                    </div>
+
+                                    <a href="https://wa.me/919916970401?text=Hi%20Nizcita%20Technologies%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
+                                        <div class="w-10 h-10 rounded-xl bg-mint-100 text-mint-700 flex items-center justify-center shrink-0 group-hover:bg-mint-700 group-hover:text-white transition"><i class="fa-brands fa-whatsapp text-lg"></i></div>
+                                        <div>
+                                            <div class="text-[10px] font-bold uppercase tracking-wider text-mint-700">WhatsApp Chat</div>
+                                            <div class="text-base font-extrabold text-mint-900">+91 99169 70401</div>
+                                        </div>
+                                    </a>
+
+                                    <div class="flex items-center gap-3 pt-3 border-t border-mint-100">
+                                        <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center shrink-0"><i class="fa-solid fa-building text-sm"></i></div>
+                                        <div>
+                                            <div class="text-[10px] font-bold uppercase tracking-wider text-mint-700">Company</div>
+                                            <div class="text-sm font-extrabold text-mint-900">Nizcita Technologies</div>
+                                            <div class="text-[11px] text-mint-700">Mr. Lokesh G S · Founder &amp; CEO</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-xl bg-mint-50 text-mint-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-clock text-sm"></i></div>
+                                        <div>
+                                            <div class="text-[10px] font-bold uppercase tracking-wider text-mint-700">Working Hours</div>
+                                            <div class="text-xs font-bold text-mint-900">Mon – Sat · 9:30 AM – 7:00 PM</div>
+                                            <div class="text-[11px] text-mint-700">Fast response on WhatsApp</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t border-mint-100 grid grid-cols-3 gap-2 text-center">
+                                <div class="bg-mint-50 rounded-xl p-2 border border-mint-200/70">
+                                    <div class="text-sm font-extrabold text-orange-600">2000+</div>
+                                    <div class="text-[10px] font-semibold text-mint-800">Websites</div>
+                                </div>
+                                <div class="bg-mint-50 rounded-xl p-2 border border-mint-200/70">
+                                    <div class="text-sm font-extrabold text-mint-700">100+</div>
+                                    <div class="text-[10px] font-semibold text-mint-800">TMS Live</div>
+                                </div>
+                                <div class="bg-mint-50 rounded-xl p-2 border border-mint-200/70">
+                                    <div class="text-sm font-extrabold text-orange-600">6+</div>
+                                    <div class="text-[10px] font-semibold text-mint-800">Softwares</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-orange-50/90 border border-orange-200 rounded-2xl p-4 flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center shrink-0 text-xs mt-0.5"><i class="fa-solid fa-bolt"></i></div>
+                            <div>
+                                <div class="font-bold text-mint-900 text-xs">Instant WhatsApp Routing</div>
+                                <p class="text-[11px] text-mint-800 leading-relaxed mt-0.5">
+                                    Submitting opens WhatsApp with your structured inquiry pre-filled for an immediate direct reply.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Clean Structured Enquiry Form -->
+                    <div class="lg:col-span-8 bg-white p-6 sm:p-7 rounded-2xl border border-mint-200 shadow-soft flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-3 border-b border-mint-100">
+                                <div>
+                                    <h3 class="text-xl font-extrabold text-mint-900">Send a Project Inquiry</h3>
+                                    <p class="text-xs text-mint-700 mt-0.5">Fields marked with <span class="text-orange-600 font-bold">*</span> are required.</p>
+                                </div>
+                                <span class="text-[11px] font-bold text-mint-800 bg-mint-50 border border-mint-200 px-3 py-1 rounded-full">
+                                    <i class="fa-solid fa-shield-halved text-orange-600 mr-1"></i>No Spam · Direct Reply
+                                </span>
+                            </div>
+
+                            <form onsubmit="submitForm(event)" class="space-y-4">
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="c-name" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Full Name <span class="text-orange-600">*</span></label>
+                                        <input id="c-name" type="text" required placeholder="e.g. Rajesh Kumar" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                    </div>
+                                    <div>
+                                        <label for="c-phone" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Phone / WhatsApp <span class="text-orange-600">*</span></label>
+                                        <input id="c-phone" type="tel" required placeholder="e.g. 9876543210" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="c-company" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Business / Company Name</label>
+                                        <input id="c-company" type="text" placeholder="e.g. ABC Logistics Pvt Ltd" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                    </div>
+                                    <div>
+                                        <label for="c-email" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Email Address</label>
+                                        <input id="c-email" type="email" placeholder="e.g. name@company.com" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="c-service" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Service Needed <span class="text-orange-600">*</span></label>
+                                        <select id="c-service" required class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                            <option value="TMS Software">TMS Software (100+ Clients Live)</option>
+                                            <option value="Custom Software Development">Custom Software Development</option>
+                                            <option value="Business Website Design">Business Website Design</option>
+                                            <option value="Web Portal / Dashboard">Web Portal / Dashboard</option>
+                                            <option value="Domain Purchase">Domain Purchase (.com / .in / .co.in / .org)</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="c-city" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">City / Location</label>
+                                        <input id="c-city" type="text" placeholder="e.g. Bengaluru, Karnataka" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="c-message" class="block text-xs font-bold uppercase tracking-wider text-mint-800 mb-1.5">Project Requirements <span class="text-orange-600">*</span></label>
+                                    <textarea id="c-message" rows="3" required placeholder="Briefly describe your software, website, or domain requirement, expected features, or timeline..." class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-mint-200 bg-mint-50/40 focus:bg-white focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 focus:outline-none transition resize-none"></textarea>
+                                </div>
+
+                                <div class="pt-1 flex flex-wrap items-center justify-between gap-3">
+                                    <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-sm font-bold shadow-md shadow-orange-600/20 transition inline-flex items-center justify-center gap-2">
+                                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                                        <span>Send Inquiry on WhatsApp</span>
+                                    </button>
+                                    <span id="form-fallback" class="hidden text-xs text-mint-800">
+                                        Popup blocked? <a id="form-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="font-bold text-orange-600 underline">Open WhatsApp here</a>
+                                    </span>
+                                    <span class="text-[11px] text-mint-700 font-medium">Or call <a href="tel:+919916970401" class="font-bold text-mint-900 hover:text-orange-600">+91 99169 70401</a></span>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Logo Updated + Alignment Properly Fit) -->
+    <footer class="bg-mint-100 text-mint-900 border-t border-mint-300 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                <!-- Brand Column -->
+                <div class="sm:col-span-2 lg:col-span-5">
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="font-extrabold text-[1.45rem] leading-none tracking-tight text-mint-950 select-none">nizc<span class="inline-block bg-[#ff0000] text-white font-extrabold px-1.5 py-0.5 mx-0.5 rounded-[5px] leading-none align-baseline">IT</span>a</span>
+                    </div>
+                    <p class="text-sm text-mint-800 leading-relaxed max-w-sm">
+                        Custom business software, flagship TMS Software (100+ active clients), website designing, and domain registration at minimum, reasonable prices.
+                    </p>
+                </div>
+
+                <!-- Navigation Column -->
+                <div class="lg:col-span-3">
+                    <div class="text-xs font-bold uppercase tracking-[0.16em] text-orange-600 mb-4">Navigation</div>
+                    <ul class="space-y-2.5 text-sm font-medium">
+                        <li><button type="button" onclick="navigate('home')" class="hover:text-orange-600 transition text-left">Home</button></li>
+                        <li><button type="button" onclick="navigate('about')" class="hover:text-orange-600 transition text-left">About</button></li>
+                        <li><button type="button" onclick="navigate('services')" class="hover:text-orange-600 transition text-left">Service</button></li>
+                        <li><button type="button" onclick="navigate('domain')" class="hover:text-orange-600 transition text-left">Domain Purchase</button></li>
+                        <li><button type="button" onclick="navigate('contact')" class="hover:text-orange-600 transition text-left">Contact</button></li>
+                    </ul>
+                </div>
+
+                <!-- Reach Us Column -->
+                <div class="lg:col-span-4">
+                    <div class="text-xs font-bold uppercase tracking-[0.16em] text-orange-600 mb-4">Reach Us</div>
+                    <div class="space-y-3 text-sm font-medium">
+                        <a href="tel:+919916970401" class="flex items-center gap-3 hover:text-orange-600 transition">
+                            <i class="fa-solid fa-phone text-orange-600 w-4 text-center shrink-0"></i>
+                            <span>+91 99169 70401</span>
+                        </a>
+                        <a href="https://wa.me/919916970401" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-orange-600 transition">
+                            <i class="fa-brands fa-whatsapp text-orange-600 w-4 text-center text-base shrink-0"></i>
+                            <span>WhatsApp: 9916970401</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-mint-200 bg-mint-200/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-mint-800 font-medium text-center sm:text-left">
+                <span>&copy; <span id="year">2026</span> Nizcita Technologies. All rights reserved.</span>
+                <span>Custom Software · TMS · Websites · Domains</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Icons (Bottom Right) -->
+    <div class="fixed bottom-4 right-4 z-50 flex flex-col gap-2.5">
+        <a href="tel:+919916970401" aria-label="Call Nizcita Technologies" title="Call +91 99169 70401" class="float-btn w-11 h-11 rounded-full bg-mint-700 hover:bg-mint-800 border-2 border-white text-white flex items-center justify-center text-lg">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/919916970401?text=Hi%20Nizcita%20Technologies%2C%20I%20would%20like%20to%20inquire%20about%20software%20%2F%20website%20design." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Nizcita Technologies" title="WhatsApp +91 99169 70401" class="float-btn wa-pulse relative w-11 h-11 rounded-full bg-orange-600 hover:bg-orange-500 border-2 border-white text-white flex items-center justify-center text-2xl">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-mint-900 border border-orange-400/50 text-white px-5 py-3.5 rounded-xl shadow-2xl text-sm font-semibold hidden z-50 items-center gap-2.5 max-w-[90vw]">
+        <i class="fa-solid fa-spider text-orange-400 shrink-0"></i>
+        <span id="toast-msg">Inquiry ready!</span>
+    </div>
+
+    <script>
+        const VALID_PAGES = ['home', 'about', 'services', 'domain', 'contact'];
+        const WHATSAPP_NUMBER = '919916970401';
+        const PHONE_NUMBER = '9916970401';
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function navigate(page, pushHash = true) {
+            const targetPage = VALID_PAGES.includes(page) ? page : 'home';
+            document.querySelectorAll('.page-section').forEach(el => el.classList.remove('active'));
+            const section = document.getElementById('page-' + targetPage);
+            if (section) section.classList.add('active');
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                const isActive = btn.dataset.nav === targetPage;
+                btn.classList.toggle('bg-orange-600', isActive);
+                btn.classList.toggle('text-white', isActive);
+                btn.classList.toggle('font-bold', isActive);
+                btn.classList.toggle('shadow-sm', isActive);
+                btn.classList.toggle('text-mint-900', !isActive);
+                btn.classList.toggle('font-semibold', !isActive);
+            });
+
+            document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+                const isActive = btn.dataset.mobileNav === targetPage;
+                btn.classList.toggle('bg-orange-600', isActive);
+                btn.classList.toggle('text-white', isActive);
+                btn.classList.toggle('font-bold', isActive);
+                btn.classList.toggle('text-mint-900', !isActive);
+                btn.classList.toggle('font-semibold', !isActive);
+            });
+
+            if (pushHash && window.location.hash !== '#' + targetPage) {
+                history.pushState(null, '', '#' + targetPage);
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (VALID_PAGES.includes(hash)) navigate(hash, false);
+        });
+
+        (function initRoute() {
+            const hash = window.location.hash.replace('#', '');
+            if (VALID_PAGES.includes(hash)) navigate(hash, false);
+        })();
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const icon = document.getElementById('mobile-menu-icon');
+            const isHidden = menu.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!isHidden));
+            icon.className = isHidden ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+        }
+
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+            icon.className = 'fa-solid fa-bars text-lg';
+        }
+
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const dots = document.querySelectorAll('.slide-dot');
+        const carousel = document.getElementById('hero-carousel');
+        let slideTimer = null;
+
+        function showSlide(idx) {
+            currentSlide = (idx + slides.length) % slides.length;
+            slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+            if (dots && dots.length) {
+                dots.forEach((d, i) => {
+                    const active = i === currentSlide;
+                    d.classList.toggle('w-8', active);
+                    d.classList.toggle('bg-orange-600', active);
+                    d.classList.toggle('w-2', !active);
+                    d.classList.toggle('bg-mint-400', !active);
+                });
+            }
+        }
+
+        function changeSlide(dir) { showSlide(currentSlide + dir); resetSlideTimer(); }
+        function goToSlide(idx) { showSlide(idx); resetSlideTimer(); }
+        function startSlideTimer() { stopSlideTimer(); slideTimer = setInterval(() => { if (!document.hidden) showSlide(currentSlide + 1); }, 2800); }
+        function stopSlideTimer() { if (slideTimer) { clearInterval(slideTimer); slideTimer = null; } }
+        function resetSlideTimer() { startSlideTimer(); }
+
+        carousel.addEventListener('mouseenter', stopSlideTimer);
+        carousel.addEventListener('mouseleave', startSlideTimer);
+
+        let touchStartX = 0;
+        carousel.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+        carousel.addEventListener('touchend', e => {
+            const diff = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(diff) > 50) changeSlide(diff < 0 ? 1 : -1);
+        }, { passive: true });
+
+        startSlideTimer();
+
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) startSlideTimer();
+        });
+
+
+        function filterServices(cat, clickedBtn) {
+            document.querySelectorAll('.srv-card[data-cat]').forEach(card => {
+                card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+            });
+            document.querySelectorAll('.srv-filter').forEach(btn => {
+                btn.classList.remove('bg-orange-600', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-white', 'border', 'border-mint-200', 'text-mint-900');
+            });
+            if (clickedBtn) {
+                clickedBtn.classList.add('bg-orange-600', 'text-white', 'shadow-sm');
+                clickedBtn.classList.remove('bg-white', 'border', 'border-mint-200', 'text-mint-900');
+            }
+        }
+
+        function openInquiry(serviceName) {
+            navigate('contact');
+            const select = document.getElementById('c-service');
+            if (select) {
+                for (const opt of select.options) {
+                    if (opt.value.toLowerCase() === serviceName.toLowerCase() ||
+                        opt.value.toLowerCase().includes(serviceName.toLowerCase())) {
+                        select.value = opt.value;
+                        break;
+                    }
+                }
+            }
+            const msg = document.getElementById('c-message');
+            if (msg) {
+                msg.value = `Hi Nizcita Technologies, I am interested in ${serviceName}. Please share details and pricing.`;
+                setTimeout(() => msg.focus(), 300);
+            }
+        }
+
+        function sanitizeDomainBase(input) {
+            let clean = input.trim().toLowerCase();
+            clean = clean.replace(/^https?:\/\//, '').replace(/^www\./, '');
+            clean = clean.split('/')[0];
+            clean = clean.replace(/\.(co\.in|com|in|org|net|io|biz|info)$/, '');
+            clean = clean.split('.')[0];
+            return clean.replace(/[^a-z0-9-]/g, '').replace(/^-+|-+$/g, '');
+        }
+
+        function quickDomain(name) {
+            const input = document.getElementById('domain-input');
+            input.value = name;
+            renderDomainResults(name);
+        }
+
+        function searchDomain(e) {
+            e.preventDefault();
+            const raw = sanitizeDomainBase(document.getElementById('domain-input').value);
+            if (!raw) {
+                showToast('Please enter a valid domain name (letters, numbers, or hyphens).');
+                return;
+            }
+            renderDomainResults(raw);
+        }
+
+        function renderDomainResults(base) {
+            const exts = [
+                { ext: '.com', price: '₹2,899/yr*', note: 'Best for global credibility', badge: 'Recommended' },
+                { ext: '.in', price: '₹2,599/yr*', note: 'Popular for Indian businesses', badge: '' },
+                { ext: '.co.in', price: '₹2,499/yr*', note: 'Budget-friendly commercial India', badge: '' },
+                { ext: '.org', price: '₹2,999/yr*', note: 'Trusted for organizations', badge: '' },
+                { ext: '.ai', price: '₹10,649/yr*', note: 'AI & tech brands', badge: '' },
+                { ext: '.io', price: '₹7,259/yr*', note: 'Startups & SaaS', badge: '' },
+                { ext: '.tech', price: '₹6,999/yr*', note: 'Technology businesses', badge: '' },
+                { ext: '.online', price: '₹5,999/yr*', note: 'Digital presence', badge: '' },
+                { ext: '.shop', price: '₹5,999/yr*', note: 'E-commerce stores', badge: '' },
+                { ext: '.store', price: '₹5,999/yr*', note: 'Online retail', badge: '' },
+                { ext: '.net', price: '₹4,999/yr*', note: 'Networks & IT', badge: '' },
+                { ext: '.studio', price: '₹4,549/yr*', note: 'Creative & design', badge: '' },
+                { ext: '.me', price: '₹3,939/yr*', note: 'Personal brand', badge: '' },
+                { ext: '.live', price: '₹3,679/yr*', note: 'Events & media', badge: '' },
+                { ext: '.co', price: '₹3,389/yr*', note: 'Company & startup', badge: '' },
+                { ext: '.space', price: '₹3,199/yr*', note: 'Modern workspace', badge: '' },
+                { ext: '.pro', price: '₹3,099/yr*', note: 'Professionals', badge: '' },
+                { ext: '.chat', price: '₹2,999/yr*', note: 'Community & apps', badge: '' },
+                { ext: '.blog', price: '₹2,909/yr*', note: 'Content & news', badge: '' },
+                { ext: '.cloud', price: '₹2,519/yr*', note: 'Cloud & hosting', badge: '' },
+                { ext: '.sbs', price: '₹1,599/yr*', note: 'Side business', badge: '' },
+                { ext: '.cc', price: '₹1,069/yr*', note: 'Short & memorable', badge: 'Lowest Cost' }
+            ];
+
+            const box = document.getElementById('domain-results');
+            box.classList.remove('hidden');
+            box.innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <h3 class="text-lg sm:text-xl font-extrabold text-mint-900">Results for <span class="font-mono text-orange-600">${base}</span></h3>
+                    <span class="text-xs font-medium text-mint-700">Click Buy via WhatsApp to confirm live availability</span>
+                </div>
+                <div class="space-y-3">
+                    ${exts.map(item => {
+                        const domain = base + item.ext;
+                        const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=` + encodeURIComponent(`Hi Nizcita Technologies, I want to purchase the domain: ${domain}`);
+                        return `
+                            <div class="bg-white border border-mint-200 hover:border-orange-300 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-soft transition">
+                                <div>
+                                    <div class="flex items-center gap-2.5 flex-wrap">
+                                        <span class="font-mono text-lg sm:text-xl font-bold text-mint-900">${domain}</span>
+                                        ${item.badge ? `<span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-orange-50 text-orange-700 border border-orange-200">${item.badge}</span>` : ''}
+                                    </div>
+                                    <div class="text-xs font-medium text-mint-700 mt-1">
+                                        <i class="fa-solid fa-spider text-orange-600 mr-1"></i>${item.note} · Request to confirm availability
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 ml-auto">
+                                    <div class="font-extrabold text-mint-900 text-lg">${item.price}</div>
+                                    <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-sm font-bold transition inline-flex items-center gap-1.5 whitespace-nowrap">
+                                        <i class="fa-solid fa-spider text-sm"></i>
+                                        <span>Buy via WhatsApp</span>
+                                    </a>
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+            box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function toggleFaq(btn) {
+            const item = btn.closest('.faq-item');
+            item.classList.toggle('open');
+        }
+
+        function copyPhone() {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText('+91 ' + PHONE_NUMBER).then(() => {
+                    showToast('Phone number copied: +91 ' + PHONE_NUMBER);
+                }).catch(() => {
+                    showToast('Call us at +91 ' + PHONE_NUMBER);
+                });
+            } else {
+                showToast('Call us at +91 ' + PHONE_NUMBER);
+            }
+        }
+
+        function submitForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('c-name').value.trim();
+            const phone = document.getElementById('c-phone').value.trim();
+            const company = document.getElementById('c-company').value.trim();
+            const email = document.getElementById('c-email').value.trim();
+            const service = document.getElementById('c-service').value;
+            const city = document.getElementById('c-city').value.trim();
+            const message = document.getElementById('c-message').value.trim();
+
+            const lines = [
+                'Hi Nizcita Technologies,',
+                `Name: ${name}`,
+                `Phone: ${phone}`,
+                company ? `Company: ${company}` : null,
+                email ? `Email: ${email}` : null,
+                `Service: ${service}`,
+                city ? `City: ${city}` : null,
+                `Requirement: ${message}`
+            ].filter(Boolean);
+            const plainMessage = lines.join('\n');
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=` + encodeURIComponent(plainMessage);
+
+            const fallback = document.getElementById('form-fallback');
+            const fallbackLink = document.getElementById('form-fallback-link');
+            fallbackLink.href = waUrl;
+            fallback.classList.remove('hidden');
+
+            const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+            if (win) {
+                showToast(`Thanks ${name}! Opening WhatsApp...`);
+            } else {
+                showToast(`Thanks ${name}! Tap "Open WhatsApp here" below.`);
+            }
+            e.target.reset();
+        }
+
+const bannerState = {};
+        function initBannerSlider(id, intervalMs = 3400) {
+            const root = document.getElementById(id);
+            if (!root) return;
+            const items = root.querySelectorAll('.hero-slide-text');
+            if (!items.length) return;
+            bannerState[id] = { idx: 0, total: items.length, timer: null };
+            const start = () => {
+                if (bannerState[id].timer) clearInterval(bannerState[id].timer);
+                bannerState[id].timer = setInterval(() => {
+                    if (!document.hidden) setBannerSlide(id, bannerState[id].idx + 1);
+                }, intervalMs);
+            };
+            bannerState[id].start = start;
+            root.addEventListener('mouseenter', () => clearInterval(bannerState[id].timer));
+            root.addEventListener('mouseleave', start);
+            start();
+        }
+        function setBannerSlide(id, idx) {
+            const root = document.getElementById(id);
+            const state = bannerState[id];
+            if (!root || !state) return;
+            state.idx = (idx + state.total) % state.total;
+            root.querySelectorAll('.hero-slide-text').forEach((el, i) => el.classList.toggle('active', i === state.idx));
+            root.querySelectorAll('.banner-dot').forEach((dot, i) => {
+                const active = i === state.idx;
+                dot.classList.toggle('w-6', active);
+                dot.classList.toggle('bg-orange-600', active);
+                dot.classList.toggle('w-2', !active);
+                dot.classList.toggle('bg-mint-300', !active);
+            });
+        }
+        function stepBannerSlide(id, delta) {
+            const state = bannerState[id];
+            if (!state) return;
+            setBannerSlide(id, state.idx + delta);
+            if (state.start) state.start();
+        }
+        initBannerSlider('about-banner-slider', 3400);
+        initBannerSlider('services-banner-slider', 3600);
+
+        let toastTimer = null;
+        function showToast(text) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = text;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4200);
+        }
+    </script>
+</body>
+</html>
